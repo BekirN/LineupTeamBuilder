@@ -1,0 +1,112 @@
+body {
+background: linear-gradient(to bottom right, #ede7f6, #d1c4e9);
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  padding-top: 40px;
+}
+
+.lineup-container {
+  background: #f5f0fa;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  width: 420px;
+  text-align: center;
+}
+
+h1 {
+  color: #6a1b9a;
+  margin-bottom: 20px;
+}
+
+.lineup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  color: #4a148c;
+  font-weight: 600;
+}
+
+select,
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #ce93d8;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+select:focus,
+input:focus {
+  border-color: #8e24aa;
+}
+
+.add-player {
+  display: flex;
+  gap: 10px;
+}
+
+.add-player button {
+  background-color: #8e24aa;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  width: 40px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-player button:hover {
+  background-color: #6a1b9a;
+}
+
+.lineup-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lineup-list li {
+  background: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin: 5px 0;
+  border: 1px solid #e1bee7;
+}
+
+.submit-btn {
+  margin-top: 10px;
+  background: #ab47bc;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #8e24aa;
+}
+
+.message {
+  margin-top: 10px;
+  color: #6a1b9a;
+  font-weight: 600;
+}
